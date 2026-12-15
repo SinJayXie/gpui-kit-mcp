@@ -1,5 +1,7 @@
 # gpui-kit-mcp
 
+[![npm](https://img.shields.io/npm/v/@dishuyl/gpui-kit-mcp?logo=npm&label=npm)](https://www.npmjs.com/package/@dishuyl/gpui-kit-mcp)
+
 English | [简体中文](https://github.com/SinJayXie/gpui-kit-mcp/blob/main/README.zh-CN.md)
 
 MCP (Model Context Protocol) server for the [GPUI Kit](https://gpui-kit.com) documentation.
@@ -17,6 +19,12 @@ It bundles the full GPUI Kit documentation into a local corpus so AI clients suc
 
 ```bash
 npx -y @dishuyl/gpui-kit-mcp --help
+```
+
+The npm package `@dishuyl/gpui-kit-mcp` is sourced from https://github.com/SinJayXie/gpui-mcp-server.git. You can also run it directly from Git:
+
+```bash
+npx -y git+https://github.com/SinJayXie/gpui-mcp-server.git --help
 ```
 
 ### MCP client configuration

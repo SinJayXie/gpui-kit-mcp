@@ -1,5 +1,7 @@
 # gpui-kit-mcp
 
+[![npm](https://img.shields.io/npm/v/@dishuyl/gpui-kit-mcp?logo=npm&label=npm)](https://www.npmjs.com/package/@dishuyl/gpui-kit-mcp)
+
 [English](https://github.com/SinJayXie/gpui-kit-mcp/blob/main/README.md) | 简体中文
 
 [GPUI Kit](https://gpui-kit.com) 官方文档的 MCP（Model Context Protocol）服务器。
@@ -17,6 +19,12 @@
 
 ```bash
 npx -y @dishuyl/gpui-kit-mcp --help
+```
+
+npm 包 `@dishuyl/gpui-kit-mcp` 的 Git 地址：https://github.com/SinJayXie/gpui-mcp-server.git。也可以直接从 Git 运行：
+
+```bash
+npx -y git+https://github.com/SinJayXie/gpui-mcp-server.git --help
 ```
 
 ### 配置 MCP 客户端
